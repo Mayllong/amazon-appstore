@@ -1,5 +1,6 @@
 {
   "latest_version": "3.0",
   "update_url": "https://github.com/Mayllong/NewTvApp-Update/releases/download/Version-Update/NewTvApp3.0.apk",
-  "changelog": "• Mejoramos Win Sports +\n• Agregamos canales nuevos a la Seccion DEPORTES y PELICULAS\n• Corrección de errores en el reproductor"
+  "changelog": "",
+  "review_mode": true
 }
